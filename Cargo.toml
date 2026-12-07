@@ -1,0 +1,12 @@
+[package]
+name = "healthtech-queue-worker"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "healthtech_queue_worker"
+path = "src/lib.rs"
+
+[[bin]]
+name = "queue_worker"
+path = "src/queue_worker.rs"

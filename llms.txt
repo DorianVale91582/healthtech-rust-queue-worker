@@ -1,0 +1,19 @@
+# healthtech-rust-queue-worker
+
+> Rate-limited Rust worker for patient-safe appointment notifications.
+
+## What this repository proves
+
+User outcome: A compact worker skeleton for consuming appointment events with a visible patient-safety decision.
+Use case: healthtech-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `POST /v1/queue/consume`
+
+Infrai capabilities used: queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
